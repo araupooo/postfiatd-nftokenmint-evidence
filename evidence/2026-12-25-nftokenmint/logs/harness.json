@@ -1,0 +1,249 @@
+{
+  "cases": [
+    {
+      "case": "tx_format_type25_required_taxon_optional_offer_fields",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_v1_off_disabled_mint_offer_off_no_offer_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "mint_offer_off_amount_disabled_before_preflight",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_fixremove_on_dynamic_off_trustline_mutable_rejected",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_fixremove_off_trustline_dynamic_mutable_allowed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_unknown_rejected_universal_allowed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "base_fee_default_signer_scaling",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_transfer_fee_50000_transferable_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_transfer_fee_50001_bad_fee_before_issuer_self",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_positive_fee_nontransferable_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_issuer_equals_account_malformed_other_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_uri_empty_and_257_malformed_256_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_destination_without_amount_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_sell_offer_zero_xrp_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_offer_iou_zero_bad_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_onlyxrp_iou_offer_bad_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_negative_amount_fix_on_bad_off_passes",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_expiration_zero_bad_destination_self_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_no_issuer_no_amount_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_issuer_missing_no_issuer",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_minter_absent_or_mismatch_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_authorized_minter_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_expired_offer_after_issuer_check",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_offer_iou_fee_no_line",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_offer_same_issuer_line_exempt_with_mint_offer",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_offer_frozen_issuer_line_and_account",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_offer_destination_missing_and_disallow",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_trustline_authorized_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "serial_pre_remint_first_zero_then_count",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "serial_pre_remint_overflow_max_sequence",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "serial_remint_first_self_sequence_minus_one",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "serial_remint_first_ticket_or_minter_uses_sequence",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "serial_remint_subsequent_offset_plus_minted",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "serial_remint_minted_wrap_max_sequence",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "serial_remint_token_seq_at_max_rejected",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "serial_remint_token_seq_wrap_below_offset_rejected",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "token_id_packing_offsets_roundtrip",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "token_id_taxon_cipher_spreads_same_taxon",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "insert_new_page_owner_count_plus1",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "insert_page_with_space_no_owner_count_change",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "insert_full_page_split_owner_count_plus1",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "insert_full_equivalent_page_no_suitable_page",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_template_missing_internal_insert_failure_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_offer_fields_owner_count_plus1",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_offer_reserve_and_dir_full",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_final_reserve_skipped_when_owner_count_unchanged",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_final_reserve_checked_when_owner_count_rises",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_offer_owner_count_rise_triggers_final_reserve",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "399fa314c11f522a6393f663d52d07ae954b2dfc4dd404b431f8315d93f92783",
+  "overall_pass": true,
+  "passed": 48,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 48
+}
